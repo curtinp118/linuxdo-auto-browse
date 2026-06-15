@@ -6,16 +6,12 @@
 
 Linux.do 论坛自动浏览行为模拟器。它以浏览器用户脚本的形式运行，在页面右上角提供控制面板，用于模拟更自然的帖子阅读、滚动停顿、列表切换和可控点赞行为。
 
-## Linux.do 友链
-
 > **访问社区：[https://linux.do](https://linux.do)**  
 > 新的理想型社区。欢迎通过 Linux.do 发现技术讨论、资源分享、开发调优、AI 实践和更多有趣内容。
 
 本项目不是 Linux.do 官方项目，仅作为社区用户自用工具开源。使用时请尊重社区规则、访问频率和他人体验。
 
 ## 预览
-
-![LinuxDo Auto Browse overview](https://cdn.jsdelivr.net/gh/curtinp118/linuxdo-auto-browse@main/png/preview-overview.png)
 
 | 浏览策略 | 行为设置 |
 | --- | --- |
