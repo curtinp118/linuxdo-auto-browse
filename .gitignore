@@ -1,0 +1,7 @@
+.DS_Store
+.tmp/
+artifacts/
+archives/
+*.log
+*.tmp
+node_modules/
